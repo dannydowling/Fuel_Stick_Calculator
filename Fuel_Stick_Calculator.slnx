@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Fuel_Stick_Calculator.vcxproj" Id="7b3c8109-ff26-4e6e-9d94-ff27fa61230c" />
+</Solution>
